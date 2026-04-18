@@ -1,0 +1,52 @@
+body{
+    margin: 220px auto;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    
+   
+}
+div{
+    border: 2px;
+    position: absolute;
+    padding: 0 15px 15px 15px;
+    background-color: #22252d;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+}
+
+button{
+    width: 50px;
+    height: 50px;
+    border-width: 0px;
+    border-radius: 15px;
+    border: none;
+    color: #ffffff;
+    background-color: #292d36;
+    
+}
+.operator{
+    color: #26e7ce;
+}
+.equals {
+    background-color: #26e7ce;
+    color: #22252d;
+    grid-row: span 2;
+    height: 132px;
+}
+.equals:hover {
+    background-color: #21cfb9;
+}
+textarea{
+    width: 97%;
+    height: 50px;
+    text-align: center;
+    outline: 4px solid gray;
+}
+
+h3{
+    text-align: center;
+    color: #ffffff;
+}
